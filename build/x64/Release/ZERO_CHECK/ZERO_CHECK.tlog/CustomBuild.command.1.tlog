@@ -1,0 +1,10 @@
+^D:\PLACEMENT\PROJECTS\SEARCH ENGINE\BUILD\CMAKEFILES\6A844904DF72394E0B550873C84201C1\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SD:/Placement/Projects/Search engine" "-BD:/Placement/Projects/Search engine/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "D:/Placement/Projects/Search engine/build/MiniSearchEngine.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

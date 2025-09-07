@@ -1,0 +1,1 @@
+BM25 and TF-IDF are ranking algorithms in IR.

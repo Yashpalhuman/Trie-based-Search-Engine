@@ -1,0 +1,10 @@
+D:/Placement/Projects/Search engine/build/CMakeFiles/main.dir
+D:/Placement/Projects/Search engine/build/CMakeFiles/reversed_index.dir
+D:/Placement/Projects/Search engine/build/CMakeFiles/bm25.dir
+D:/Placement/Projects/Search engine/build/CMakeFiles/test_trie.dir
+D:/Placement/Projects/Search engine/build/CMakeFiles/test_parser.dir
+D:/Placement/Projects/Search engine/build/CMakeFiles/test_phrase.dir
+D:/Placement/Projects/Search engine/build/CMakeFiles/test_suggest.dir
+D:/Placement/Projects/Search engine/build/CMakeFiles/RUN_TESTS.dir
+D:/Placement/Projects/Search engine/build/CMakeFiles/ALL_BUILD.dir
+D:/Placement/Projects/Search engine/build/CMakeFiles/ZERO_CHECK.dir

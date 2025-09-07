@@ -1,0 +1,1 @@
+Data structures like Trie and HashMap are essential.

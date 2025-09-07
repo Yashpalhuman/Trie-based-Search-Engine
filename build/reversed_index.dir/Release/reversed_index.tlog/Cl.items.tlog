@@ -1,0 +1,10 @@
+D:\Placement\Projects\Search engine\src\reversed_index_main.cpp;D:\Placement\Projects\Search engine\build\reversed_index.dir\Release\reversed_index_main.obj
+D:\Placement\Projects\Search engine\src\utilities.cpp;D:\Placement\Projects\Search engine\build\reversed_index.dir\Release\utilities.obj
+D:\Placement\Projects\Search engine\src\tokenizer.cpp;D:\Placement\Projects\Search engine\build\reversed_index.dir\Release\tokenizer.obj
+D:\Placement\Projects\Search engine\src\trie.cpp;D:\Placement\Projects\Search engine\build\reversed_index.dir\Release\trie.obj
+D:\Placement\Projects\Search engine\src\parser.cpp;D:\Placement\Projects\Search engine\build\reversed_index.dir\Release\parser.obj
+D:\Placement\Projects\Search engine\src\phrase_index.cpp;D:\Placement\Projects\Search engine\build\reversed_index.dir\Release\phrase_index.obj
+D:\Placement\Projects\Search engine\src\suggest_index.cpp;D:\Placement\Projects\Search engine\build\reversed_index.dir\Release\suggest_index.obj
+D:\Placement\Projects\Search engine\src\cluster.cpp;D:\Placement\Projects\Search engine\build\reversed_index.dir\Release\cluster.obj
+D:\Placement\Projects\Search engine\src\metrics.cpp;D:\Placement\Projects\Search engine\build\reversed_index.dir\Release\metrics.obj
+D:\Placement\Projects\Search engine\src\dashboard.cpp;D:\Placement\Projects\Search engine\build\reversed_index.dir\Release\dashboard.obj

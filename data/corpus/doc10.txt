@@ -1,0 +1,1 @@
+Phrase search finds exact sequences of terms.
